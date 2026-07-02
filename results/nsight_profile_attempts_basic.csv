@@ -1,0 +1,7 @@
+graph,variant,impl,reorder,split_low,split_high,profile_set,kernel_filter,launch_skip_before_match,launch_count,max_iters,ncu_status,exit_code,log_file
+web-Google,cuda_naive,cuda_naive,none,32,256,basic,regex:pagerank_naive_kernel,2,1,1,ok,0,results/raw/ncu_basic_web-Google_cuda_naive_cuda_naive_none_32_256_20260701_155633.txt
+web-Google,split3_default,cuda_split3,none,32,256,basic,regex:pagerank_.*_kernel,2,3,1,ok,0,results/raw/ncu_basic_web-Google_split3_default_cuda_split3_none_32_256_20260701_155633.txt
+web-Google,split3_tuned,cuda_split3,none,64,512,basic,regex:pagerank_.*_kernel,2,3,1,ok,0,results/raw/ncu_basic_web-Google_split3_tuned_cuda_split3_none_64_512_20260701_155633.txt
+soc-LiveJournal1,cuda_naive,cuda_naive,none,32,256,basic,regex:pagerank_naive_kernel,2,1,1,ok,0,results/raw/ncu_basic_soc-LiveJournal1_cuda_naive_cuda_naive_none_32_256_20260701_155633.txt
+soc-LiveJournal1,split3_default,cuda_split3,none,32,256,basic,regex:pagerank_.*_kernel,2,3,1,ok,0,results/raw/ncu_basic_soc-LiveJournal1_split3_default_cuda_split3_none_32_256_20260701_155633.txt
+soc-LiveJournal1,split3_tuned,cuda_split3,none,64,512,basic,regex:pagerank_.*_kernel,2,3,1,ok,0,results/raw/ncu_basic_soc-LiveJournal1_split3_tuned_cuda_split3_none_64_512_20260701_155633.txt

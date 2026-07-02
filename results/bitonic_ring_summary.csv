@@ -1,0 +1,7 @@
+mode,n,p,block_size,stages,comparators,total_word_hops,max_stage_distance,max_stage_link_load,sorted,elapsed_ms
+nproc,16,16,1,10,80,416,8,16,true,0.003
+nproc,64,64,1,21,672,7680,32,64,true,0.014
+nproc,256,256,1,36,4608,128512,128,256,true,0.231
+pproc,64,4,16,3,6,256,2,64,true,0.003
+pproc,256,8,32,6,24,2816,4,256,true,0.011
+pproc,1024,16,64,10,80,26624,8,1024,true,0.039

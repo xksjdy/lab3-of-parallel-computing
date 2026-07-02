@@ -1,0 +1,17 @@
+build/
+build-cuda/
+cmake-build-*/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+__pycache__/
+*.pyc
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+
+data/*
+!data/.gitkeep

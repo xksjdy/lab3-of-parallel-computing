@@ -1,0 +1,13 @@
+baseline_role,platform,impl_label,lab2_version_tag,graph,n,nnz,alpha,eps,threads,schedule,iterations,total_ms,per_iter_ms,mteps,ns_per_edge,speedup_vs_platform_serial,source_file
+serial_reference,windows,cpu_serial,serial,kronecker_16,65536,1048576,0.850000,1.00e-06,1,none,26,23.9669,0.9218,1137.5309,0.8791,1.0000,../Lab2/results/serial_baseline_windows.csv
+serial_reference,windows,cpu_serial,serial,kronecker_20,1048576,16777216,0.850000,1.00e-06,1,none,43,1151.1201,26.7702,626.7124,1.5956,1.0000,../Lab2/results/serial_baseline_windows.csv
+serial_reference,windows,cpu_serial,serial,web-Google,916428,5105039,0.850000,1.00e-06,1,none,62,823.2040,13.2775,384.4880,2.6009,1.0000,../Lab2/results/serial_baseline_windows.csv
+serial_reference,windows,cpu_serial,serial,soc-LiveJournal1,4847571,68475391,0.850000,1.00e-06,1,none,49,8784.3860,179.2732,381.9611,2.6181,1.0000,../Lab2/results/serial_baseline_windows.csv
+strong_cpu_baseline,windows,openmp_guided_16t,omp_simd_outer_guided,kronecker_16,65536,1048576,0.850000,1.00e-06,16,guided,15,7.2600,0.4840,2166.4793,0.4616,1.9045,../Lab2/results/threading_windows_20260519_012805.csv
+strong_cpu_baseline,windows,openmp_guided_16t,omp_simd_outer_guided,kronecker_20,1048576,16777216,0.850000,1.00e-06,16,guided,37,214.9701,5.8100,2887.6448,0.3463,4.6076,../Lab2/results/threading_windows_20260519_012805.csv
+strong_cpu_baseline,windows,openmp_guided_16t,omp_simd_outer_guided,web-Google,916428,5105039,0.850000,1.00e-06,16,guided,62,102.0249,1.6456,3102.2357,0.3223,8.0685,../Lab2/results/threading_windows_20260519_012805.csv
+strong_cpu_baseline,windows,openmp_guided_16t,omp_simd_outer_guided,soc-LiveJournal1,4847571,68475391,0.850000,1.00e-06,16,guided,49,1946.0225,39.7147,1724.1825,0.5800,4.5140,../Lab2/results/thread_baseline_windows_20260523_supplement.csv
+auxiliary_serial_reference,linux,cpu_serial,serial,kronecker_16,65536,1048576,0.850000,1.00e-06,1,none,26,24.9182,0.9584,1094.0902,0.9140,1.0000,../Lab2/results/serial_baseline_linux.csv
+auxiliary_serial_reference,linux,cpu_serial,serial,kronecker_20,1048576,16777216,0.850000,1.00e-06,1,none,43,1170.2302,27.2147,616.4762,1.6221,1.0000,../Lab2/results/serial_baseline_linux.csv
+auxiliary_serial_reference,linux,cpu_serial,serial,web-Google,916428,5105039,0.850000,1.00e-06,1,none,62,850.2974,13.7145,372.2366,2.6865,1.0000,../Lab2/results/serial_baseline_linux.csv
+auxiliary_serial_reference,linux,cpu_serial,serial,soc-LiveJournal1,4847571,68475391,0.850000,1.00e-06,1,none,49,9290.0393,189.5926,361.1712,2.7688,1.0000,../Lab2/results/serial_baseline_linux.csv
